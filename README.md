@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Aarez Ali 👋
 
-<!--
-**AarezAli/AarezAli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Science enthusiast** turning raw data into clear insights and useful models.
 
-Here are some ideas to get you started:
+## What I Do
+- 📊 Data analysis and visualization
+- 🤖 Machine learning and predictive modeling
+- 🧹 Data cleaning and feature engineering
+- 📈 Turning numbers into stories that drive decisions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+Pandas
+Numpy
+Matplotlib
+Seaborn
+SQL
+
+## Currently
+- 🔭 Working on data science projects and sharpening my ML skills
+- 🌱 Always learning something new
+
+
+---
+⭐ Feel free to explore my repositories!
